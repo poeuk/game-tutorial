@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash /Users/jonguk/project/game/.claude/scripts/show-stage.sh"
+          }
+        ]
+      }
+    ]
+  }
+}
